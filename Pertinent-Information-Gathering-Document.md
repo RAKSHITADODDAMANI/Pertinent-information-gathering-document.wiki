@@ -1,0 +1,9 @@
+Welcome to the Pertinent-information-gathering-document wiki!
+|SI. No |Electronics | Mechanical | Mechanism/ Working principle identified| Links |
+|-------|------------|------------|----------------------------------------|-------|
+| 1. | Wires,2 servos,6V Rechargable battery, Arduino Nano IO Expansion board, Arduino Compatible Nano board, MyoWare Muscle Sensor| Plyers, Wire cutters, Ex-acto knife, Flathead and Phillips Screwdrivers, Flexible Nylon Paracord, Fishing Wire |This [simple human-like hand] uses multiple motors with one long tendon roped through the fingers to close and relax the hand, and move the fingers independently. This technology combined with exponentially improving AI systems is allowing for an increasing array of uses for the robot hands. |https://youtu.be/RJNDjnWV8Eo|
+|2.|Arduino, Servo motors, Gears |20gauge sheet metal(Iron),driving motors: 4 high torque,150 rpm 24V dc motors, Aluminium stock, Iron stock bars|For the shoulder and the elbow, basically all workings are the same. For both, use some very high toque 4 RPM 24V DC 'Industrial Motors' to lift almost anything we wanted to. Both are attached to each other with the help of some light weight, strong aluminium tubing salvaged from old curtain holders and using them only made a very frugal but effective coupling to attach the motor to the aluminium tube. | instructables.com / https://youtu.be/DHo10H7_Y9g|
+|3.|
+|4.|
+|5.|Servo motor, a controller board, and an AC or DC electric motor. |Seven metal segments, joined by six joints. |Kinematics: To control the movement of the arm followed by point-To-Point movement: To control the movement of each point and Path controlled movement: To control the path at which we want to move the arm. Motion Planning Or Path Planning : Forward Kinematics- End effector position from joint positions. Inverse Kinematics- Joint positions from end effector position. |https://www.youtube.com/live/QXkBMs30JAs?feature=share|
+
